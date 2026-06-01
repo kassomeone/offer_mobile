@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">Offer</string>
+
+
+    <!-- we use different callback schemes here to avoid 'Open with' dialog,
+         the intent-filter for callback must be defined in the same activity which initiates the checkout
+         to properly handle onActivityResult -->
+    <string name="cnp_in_msdk_callback_scheme">cnpinmsdk</string>
+    <string name="custom_ui_callback_scheme">customui</string>
+
+    <string name="checkout_ui_title">Ready-to-Use UI</string>
+    <string name="payment_button_title">Payment Button</string>
+    <string name="cnp_in_msdk_payment_button_title">COPYandPAY in mSDK</string>
+    <string name="custom_ui_title">SDK &amp; Your Own UI</string>
+    <string name="ui_components_title">UI Components</string>
+    <string name="select_payment_method_title">Select Payment Method</string>
+    <string name="card_fragment_title">Card Details</string>
+    <string name="checkout_immediately_with">Checkout immediately with</string>
+    <string name="sdk_version_number">mobile sdk v%s</string>
+    <string name="visa">VISA</string>
+
+    <string name="card_holder_hint">Card Holder</string>
+    <string name="card_number_hint">Card Number</string>
+    <string name="card_expiry_month_hint">MM</string>
+    <string name="card_expiry_year_hint">YY</string>
+    <string name="card_expiry_date_hint">Expiry Date</string>
+    <string name="card_cvv_hint">CVV</string>
+
+    <string name="date_delimiter">/</string>
+
+    <string name="button_ok">OK</string>
+    <string name="button_cancel">Cancel</string>
+    <string name="button_proceed_to_checkout">PROCEED TO CHECKOUT</string>
+    <string name="button_pay_now">PAY NOW</string>
+
+    <string name="message_please_wait">Please wait</string>
+    <string name="message_successful_payment">The payment was successful</string>
+    <string name="message_unsuccessful_payment">"The payment was unsuccessful"</string>
+    <string name="check_payment_status">check payment status</string>
+    <string name="message_payment_confirmation">Payment of %1$s %2$s will be executed</string>
+
+    <string name="error_message">An error occurred</string>
+    <string name="error_empty_fields">The fields must not be empty</string>
+
+</resources>

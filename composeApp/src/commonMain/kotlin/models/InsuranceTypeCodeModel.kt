@@ -1,0 +1,17 @@
+package models
+
+
+import kotlinx.serialization.SerialName
+import kotlinx.serialization.Serializable
+
+@Serializable
+data class InsuranceTypeCodeModel(
+    @SerialName("code")
+    val code: Int = -1,
+    @SerialName("codeString")
+    val codeString: String = "",
+    @SerialName("description")
+    var description: Description = Description(),
+    @SerialName("id")
+    val id: Int = 0
+)

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Offer.ipa</key>
+	<array>
+		<dict>
+			<key>architectures</key>
+			<array>
+				<string>arm64</string>
+			</array>
+			<key>buildNumber</key>
+			<string>1</string>
+			<key>certificate</key>
+			<dict>
+				<key>SHA1</key>
+				<string>69439F539561543F8FB5B8188802F72CABD4E82E</string>
+				<key>dateExpires</key>
+				<string>19/02/2027</string>
+				<key>type</key>
+				<string>Cloud Managed Apple Distribution</string>
+			</dict>
+			<key>entitlements</key>
+			<dict>
+				<key>application-identifier</key>
+				<string>HA9J67R9XC.com.offer.Ksa</string>
+				<key>aps-environment</key>
+				<string>production</string>
+				<key>com.apple.developer.team-identifier</key>
+				<string>HA9J67R9XC</string>
+				<key>get-task-allow</key>
+				<false/>
+			</dict>
+			<key>name</key>
+			<string>Offer.app</string>
+			<key>profile</key>
+			<dict>
+				<key>UUID</key>
+				<string>867453d2-acc3-4236-bef0-1218578053b9</string>
+				<key>dateExpires</key>
+				<string>19/02/2027</string>
+				<key>name</key>
+				<string>iOS Team Ad Hoc Provisioning Profile: com.offer.Ksa</string>
+			</dict>
+			<key>team</key>
+			<dict>
+				<key>id</key>
+				<string>HA9J67R9XC</string>
+				<key>name</key>
+				<string>Offer Company For Insurance Brokerage</string>
+			</dict>
+			<key>versionNumber</key>
+			<string>1.0</string>
+		</dict>
+	</array>
+</dict>
+</plist>

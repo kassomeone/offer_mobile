@@ -1,0 +1,42 @@
+[
+  {
+    "moduleId": "io.github.kevinnzou:compose-webview-multiplatform:2.0.3",
+    "file": "C:\\Users\\pc\\AndroidStudioProjects\\offer_mobile_app\\.kotlin\\metadata\\kotlinTransformedCInteropMetadataLibraries\\io.github.kevinnzou-compose-webview-multiplatform-2.0.3-iosMain-cinterop\\compose-webview-multiplatform_webview-cinterop-observer-oGgcfQ.klib",
+    "sourceSetName": "iosMain"
+  },
+  {
+    "moduleId": "io.github.mirzemehdi:kmpnotifier:1.6.1",
+    "file": "C:\\Users\\pc\\AndroidStudioProjects\\offer_mobile_app\\.kotlin\\metadata\\kotlinTransformedCInteropMetadataLibraries\\io.github.mirzemehdi-kmpnotifier-1.6.1-iosMain-cinterop\\io.github.mirzemehdi_kmpnotifier-cinterop-FirebaseMessaging-lj6_uA.klib",
+    "sourceSetName": "iosMain"
+  },
+  {
+    "moduleId": "org.jetbrains.skiko:skiko:0.9.41",
+    "file": "C:\\Users\\pc\\AndroidStudioProjects\\offer_mobile_app\\.kotlin\\metadata\\kotlinTransformedCInteropMetadataLibraries\\org.jetbrains.skiko-skiko-0.9.41-iosMain-cinterop\\org.jetbrains.skiko_skiko-cinterop-uikit-0C1hbw.klib",
+    "sourceSetName": "iosMain"
+  },
+  {
+    "moduleId": "org.jetbrains.compose.ui:ui-uikit:1.10.1",
+    "file": "C:\\Users\\pc\\AndroidStudioProjects\\offer_mobile_app\\.kotlin\\metadata\\kotlinTransformedCInteropMetadataLibraries\\org.jetbrains.compose.ui-ui-uikit-1.10.1-uikitMain-cinterop\\org.jetbrains.compose.ui_ui-uikit-cinterop-utils-Q1SrDw.klib",
+    "sourceSetName": "uikitMain"
+  },
+  {
+    "moduleId": "io.ktor:ktor-utils:3.4.0",
+    "file": "C:\\Users\\pc\\AndroidStudioProjects\\offer_mobile_app\\.kotlin\\metadata\\kotlinTransformedCInteropMetadataLibraries\\io.ktor-ktor-utils-3.4.0-iosMain-cinterop\\io.ktor_ktor-utils-cinterop-threadUtils-4Sho1A.klib",
+    "sourceSetName": "iosMain"
+  },
+  {
+    "moduleId": "io.ktor:ktor-io:3.4.0",
+    "file": "C:\\Users\\pc\\AndroidStudioProjects\\offer_mobile_app\\.kotlin\\metadata\\kotlinTransformedCInteropMetadataLibraries\\io.ktor-ktor-io-3.4.0-iosMain-cinterop\\io.ktor_ktor-io-cinterop-mutex-c5iosg.klib",
+    "sourceSetName": "iosMain"
+  },
+  {
+    "moduleId": "io.ktor:ktor-network:3.4.0",
+    "file": "C:\\Users\\pc\\AndroidStudioProjects\\offer_mobile_app\\.kotlin\\metadata\\kotlinTransformedCInteropMetadataLibraries\\io.ktor-ktor-network-3.4.0-iosMain-cinterop\\io.ktor_ktor-network-cinterop-network-PeW6gQ.klib",
+    "sourceSetName": "iosMain"
+  },
+  {
+    "moduleId": "io.ktor:ktor-network:3.4.0",
+    "file": "C:\\Users\\pc\\AndroidStudioProjects\\offer_mobile_app\\.kotlin\\metadata\\kotlinTransformedCInteropMetadataLibraries\\io.ktor-ktor-network-3.4.0-iosMain-cinterop\\io.ktor_ktor-network-cinterop-un-PeW6gQ.klib",
+    "sourceSetName": "iosMain"
+  }
+]
